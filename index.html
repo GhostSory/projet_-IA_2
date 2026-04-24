@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galerie Produits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ── Header ── -->
+  <header>
+    <div class="logo">Ma<span>•</span>ison</div>
+
+    <nav>
+      <a href="#">Collection</a>
+      <a href="#">Nouveautés</a>
+      <a href="#">À propos</a>
+    </nav>
+
+    <div class="toggle-track" id="themeToggle" title="Basculer le thème" role="button" aria-label="Basculer thème clair/foncé">
+      <div class="toggle-icon" id="toggleIcon">☀️</div>
+    </div>
+  </header>
+
+  <!-- ── Hero ── -->
+  <section class="hero">
+    <p class="hero-label">Collection Printemps 2025</p>
+    <h1>Des pièces <em>intemporelles</em><br>pour chaque moment</h1>
+    <p class="hero-sub">Une sélection soigneusement choisie d'objets d'exception alliant forme, matière et savoir-faire.</p>
+  </section>
+
+  <!-- ── Filtres ── -->
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">Tout</button>
+    <button class="filter-btn" data-filter="maison">Maison</button>
+    <button class="filter-btn" data-filter="mode">Mode</button>
+    <button class="filter-btn" data-filter="tech">Tech</button>
+  </div>
+
+  <!-- ── Grille produits ── -->
+  <main class="grid" id="grid">
+
+    <article class="card" data-category="maison">
+      <div class="card-img">
+        <div class="card-img-inner">🕯️</div>
+        <div class="card-overlay">
+          <span class="card-cta">Voir le produit</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="badge">Nouveau</span>
+          <span class="tag">Maison</span>
+        </div>
+        <h2 class="card-name">Bougie Ambre & Cèdre</h2>
+        <p class="card-desc">Cire de soja pure, parfum boisé et chaud. Durée de combustion 55 h. Fabriquée à la main en Provence.</p>
+        <div class="card-footer">
+          <div>
+            <span class="price">38 €</span>
+            <span class="price-old">52 €</span>
+          </div>
+          <span class="stars">★★★★★</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-category="mode">
+      <div class="card-img">
+        <div class="card-img-inner">🧣</div>
+        <div class="card-overlay">
+          <span class="card-cta">Voir le produit</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag">Mode</span>
+          <span class="tag">Édition limitée</span>
+        </div>
+        <h2 class="card-name">Écharpe Cachemire Miel</h2>
+        <p class="card-desc">Cachemire grade A, teinte naturelle au safran. Toucher incomparable, 190 × 70 cm.</p>
+        <div class="card-footer">
+          <div>
+            <span class="price">124 €</span>
+          </div>
+          <span class="stars">★★★★☆</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-category="tech">
+      <div class="card-img">
+        <div class="card-img-inner">🎧</div>
+        <div class="card-overlay">
+          <span class="card-cta">Voir le produit</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="badge">-20%</span>
+          <span class="tag">Tech</span>
+        </div>
+        <h2 class="card-name">Casque Minimaliste Pro</h2>
+        <p class="card-desc">Réduction de bruit active, 40 h d'autonomie, finition aluminium anodisé mat.</p>
+        <div class="card-footer">
+          <div>
+            <span class="price">239 €</span>
+            <span class="price-old">299 €</span>
+          </div>
+          <span class="stars">★★★★★</span>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <p class="footer-note">
+      Conçu avec l'aide de <strong>ChatGPT</strong> &amp; <strong>DeepSeek</strong>
+      &nbsp;·&nbsp;
+      Développé par <a href="https://github.com/GhostSory" target="_blank">GhostSory</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
